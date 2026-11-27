@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Personal datasets and captured images
+dataset/
+datasets/
+face_dataset/
+hand_dataset/
+captures/
+*.jpg
+*.jpeg
+*.png
+
+# Secrets
+.env
+
+# VS Code settings
+.vscode/
